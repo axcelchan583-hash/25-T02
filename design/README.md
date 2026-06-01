@@ -7,6 +7,7 @@ Version history:
 - `v1.md`: first post-T01 traffic-forecasting pivot. It rejects generic severe-congestion forecasting as too crowded and ranks possible coupled systems: EV charging, reliable routing / logistics, active sensing, mobility-on-demand / robotaxi, metro / transit, weather / disruption, and shared bike / micromobility.
 - `algorithm_first_scan_20260530.md`: scan of recent CS conference algorithm families suitable for management-facing traffic forecasting. Current recommendation: contextual optimization / decision-focused learning as the algorithmic spine; spatiotemporal foundation models as base predictors only.
 - `premortem_20260601.md`: adversarial pre-mortem + 2026-06-01 literature check. Finding: both headline tracks (reliable/risk-aware routing and EV charging-route/station assignment) are already published in 2025–2026 with the same forecast→optimizer→decision-metric stack, and the method is the textbook DFL shortest-path example. Supersedes the optimistic framing in `v1.md` / `algorithm_first_scan_20260530.md`.
+- `management_framing_20260601.md`: pivots the project identity to a management contribution per the owner's constraint ("must be management-leaning"). Reframes from "a better prediction method" (collided) to "the operational value/conditions of congestion-prediction analytics" (open). Anchors it in the prescriptive-analytics / value-of-information stream; gives three managerial anchors and a value-heterogeneity kill-test.
 
 Current stop/go summary (updated 2026-06-01):
 
